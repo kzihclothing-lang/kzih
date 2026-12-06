@@ -37,8 +37,7 @@ export function Header() {
   return (
     <header
       className={cn(
-        "fixed left-0 right-0 z-40 transition-all duration-500",
-        isHome && !scrolled ? "top-[33px]" : "top-0",
+        "fixed top-0 left-0 right-0 z-40 transition-all duration-500",
         solidBg
           ? "bg-obsidian/95 backdrop-blur-md border-b border-graphite/80"
           : "bg-transparent border-b border-transparent"

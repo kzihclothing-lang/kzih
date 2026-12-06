@@ -5,7 +5,7 @@ export interface NavItem {
 }
 
 export const announcementConfig = {
-  enabled: true,
+  enabled: false,
   text: "KHIZ — THE NEW SEASON IS HERE",
   href: "/collections/the-new-drop",
 };

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import gsap from "gsap";
@@ -8,14 +8,34 @@ import { ArrowRight } from "lucide-react";
 
 interface CinematicHeroProps {
   videoSrc?: string;
-  posterSrc?: string;
+  slides?: { src: string; alt: string }[];
 }
+
+const DEFAULT_SLIDES = [
+  {
+    src: "/images/hero-campaign.png",
+    alt: "KHIZ Dark Luxury Streetwear Campaign — Look 01",
+  },
+  {
+    src: "/images/hero-campaign-men.png",
+    alt: "KHIZ Dark Luxury Streetwear Campaign — Look 02",
+  },
+];
 
 export function CinematicHero({
   videoSrc,
-  posterSrc = "/images/hero-campaign.png",
+  slides = DEFAULT_SLIDES,
 }: CinematicHeroProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    if (videoSrc || slides.length <= 1) return;
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % slides.length);
+    }, 6000);
+    return () => clearInterval(interval);
+  }, [videoSrc, slides.length]);
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
@@ -42,7 +62,7 @@ export function CinematicHero({
       ref={containerRef}
       className="relative w-full h-[100dvh] min-h-[580px] max-h-[1100px] bg-obsidian overflow-hidden flex items-end"
     >
-      {/* Background Media: Video with Poster & Image Fallback */}
+      {/* Background Media: Video or Crossfade Slideshow */}
       <div className="absolute inset-0">
         {videoSrc ? (
           <video
@@ -50,20 +70,25 @@ export function CinematicHero({
             muted
             loop
             playsInline
-            poster={posterSrc}
+            poster={slides[0]?.src}
             className="w-full h-full object-cover object-center scale-[1.02]"
           >
             <source src={videoSrc} type="video/mp4" />
           </video>
         ) : (
-          <Image
-            src={posterSrc}
-            alt="KHIZ Dark Luxury Streetwear Campaign"
-            fill
-            priority
-            className="object-cover object-center"
-            sizes="100vw"
-          />
+          slides.map((slide, idx) => (
+            <Image
+              key={slide.src}
+              src={slide.src}
+              alt={slide.alt}
+              fill
+              priority={idx === 0}
+              className={`object-cover object-center transition-opacity duration-1000 ease-in-out ${
+                idx === activeSlide ? "opacity-100" : "opacity-0"
+              }`}
+              sizes="100vw"
+            />
+          ))
         )}
 
         {/* Cinematic vignette & contrast overlay */}
@@ -96,6 +121,25 @@ export function CinematicHero({
             </Link>
           </div>
         </div>
+
+        {/* Minimal Slide Indicators */}
+        {!videoSrc && slides.length > 1 && (
+          <div className="flex items-center gap-2 mt-8 sm:mt-0 sm:absolute sm:right-10 lg:right-12 sm:bottom-24 lg:bottom-28">
+            {slides.map((_, idx) => (
+              <button
+                key={idx}
+                type="button"
+                onClick={() => setActiveSlide(idx)}
+                aria-label={`View campaign slide ${idx + 1}`}
+                className={`h-[2px] transition-all duration-500 cursor-pointer ${
+                  idx === activeSlide
+                    ? "w-10 bg-bone"
+                    : "w-5 bg-antique-silver/40 hover:bg-antique-silver"
+                }`}
+              />
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

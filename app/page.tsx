@@ -13,7 +13,7 @@ export default function HomePage() {
 
   return (
     <>
-      <CinematicHero posterSrc="/images/hero-campaign.png" />
+      <CinematicHero />
 
       <NewDropSection />
 
