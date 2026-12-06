@@ -26,7 +26,7 @@ export function NewsletterSection() {
           PRIVATE DISPATCH
         </p>
         <h2 className="font-display font-bold text-3xl sm:text-5xl tracking-[0.08em] uppercase text-bone mb-5">
-          ENTER THE KHIZ WORLD.
+          ENTER THE KIZH WORLD.
         </h2>
         <p className="text-sm sm:text-base text-muted-silver max-w-lg mx-auto mb-10 leading-relaxed">
           Be the first to know about upcoming collections, exclusive releases
@@ -65,7 +65,7 @@ export function NewsletterSection() {
           )}
           {status === "success" && (
             <p className="text-xs text-bone tracking-[0.1em]">
-              Thank you. You are registered for KHIZ dispatches.
+              Thank you. You are registered for KIZH dispatches.
             </p>
           )}
         </form>

@@ -1,37 +1,37 @@
 @import "tailwindcss";
 
 :root {
-  --khiz-obsidian: #090909;
-  --khiz-charcoal: #171717;
-  --khiz-graphite: #252525;
-  --khiz-antique-silver: #a7a39d;
-  --khiz-muted-silver: #c4c1bb;
-  --khiz-bone: #e8e5df;
+  --kizh-obsidian: #090909;
+  --kizh-charcoal: #171717;
+  --kizh-graphite: #252525;
+  --kizh-antique-silver: #a7a39d;
+  --kizh-muted-silver: #c4c1bb;
+  --kizh-bone: #e8e5df;
 }
 
 @theme inline {
-  --color-obsidian: var(--khiz-obsidian);
-  --color-charcoal: var(--khiz-charcoal);
-  --color-graphite: var(--khiz-graphite);
-  --color-antique-silver: var(--khiz-antique-silver);
-  --color-muted-silver: var(--khiz-muted-silver);
-  --color-bone: var(--khiz-bone);
+  --color-obsidian: var(--kizh-obsidian);
+  --color-charcoal: var(--kizh-charcoal);
+  --color-graphite: var(--kizh-graphite);
+  --color-antique-silver: var(--kizh-antique-silver);
+  --color-muted-silver: var(--kizh-muted-silver);
+  --color-bone: var(--kizh-bone);
   --font-display: var(--font-syne), sans-serif;
   --font-serif: var(--font-cormorant), serif;
   --font-sans: var(--font-inter), sans-serif;
 }
 
 html {
-  background-color: var(--khiz-obsidian);
-  color: var(--khiz-bone);
+  background-color: var(--kizh-obsidian);
+  color: var(--kizh-bone);
   scroll-behavior: smooth;
   overflow-x: clip;
   max-width: 100%;
 }
 
 body {
-  background-color: var(--khiz-obsidian);
-  color: var(--khiz-bone);
+  background-color: var(--kizh-obsidian);
+  color: var(--kizh-bone);
   font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
   overflow-x: clip;
   touch-action: manipulation;
@@ -41,7 +41,7 @@ body {
 }
 
 /* Subtle film grain texture */
-.khiz-grain::before {
+.kizh-grain::before {
   content: "";
   position: fixed;
   inset: 0;
@@ -58,21 +58,21 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--khiz-obsidian);
+  background: var(--kizh-obsidian);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--khiz-graphite);
+  background: var(--kizh-graphite);
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--khiz-antique-silver);
+  background: var(--kizh-antique-silver);
 }
 
 /* Selection */
 ::selection {
-  background-color: var(--khiz-bone);
-  color: var(--khiz-obsidian);
+  background-color: var(--kizh-bone);
+  color: var(--kizh-obsidian);
 }
 
 /* Reduced motion */

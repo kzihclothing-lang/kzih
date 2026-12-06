@@ -4,9 +4,9 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "About KHIZ",
+  title: "About KIZH",
   description:
-    "KHIZ is an independent fashion label built around individuality, creative expression, and the freedom to exist beyond conventional style.",
+    "KIZH is an independent fashion label built around individuality, creative expression, and the freedom to exist beyond conventional style.",
 };
 
 export default function AboutPage() {
@@ -16,7 +16,7 @@ export default function AboutPage() {
       <section className="relative w-full min-h-[70vh] flex items-end border-b border-graphite overflow-hidden">
         <Image
           src="/images/campaign-bw.png"
-          alt="KHIZ Editorial Story"
+          alt="KIZH Editorial Story"
           fill
           priority
           className="object-cover object-center grayscale contrast-125"
@@ -45,7 +45,7 @@ export default function AboutPage() {
             </div>
             <div className="lg:col-span-7 space-y-6 text-base text-muted-silver leading-relaxed">
               <p>
-                KHIZ is an independent fashion label built around individuality,
+                KIZH is an independent fashion label built around individuality,
                 creative expression and the freedom to exist beyond
                 conventional style.
               </p>

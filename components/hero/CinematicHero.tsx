@@ -14,11 +14,11 @@ interface CinematicHeroProps {
 const DEFAULT_SLIDES = [
   {
     src: "/images/hero-campaign.png",
-    alt: "KHIZ Dark Luxury Streetwear Campaign — Look 01",
+    alt: "KIZH Dark Luxury Streetwear Campaign — Look 01",
   },
   {
     src: "/images/hero-campaign-men.png",
-    alt: "KHIZ Dark Luxury Streetwear Campaign — Look 02",
+    alt: "KIZH Dark Luxury Streetwear Campaign — Look 02",
   },
 ];
 
@@ -104,7 +104,7 @@ export function CinematicHero({
           </p>
 
           <h1 className="hero-reveal font-display font-extrabold text-5xl sm:text-7xl lg:text-[7rem] tracking-[0.12em] sm:tracking-[0.18em] text-bone leading-[0.95] mb-6">
-            KHIZ
+            KIZH
           </h1>
 
           <p className="hero-reveal font-serif italic text-xl sm:text-2xl lg:text-3xl text-muted-silver tracking-[0.04em] mb-10">

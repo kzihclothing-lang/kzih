@@ -23,7 +23,7 @@ export default function CartPage() {
               Your bag is empty.
             </p>
             <p className="text-xs tracking-[0.18em] uppercase text-antique-silver mb-8">
-              Discover the latest KHIZ silhouettes.
+              Discover the latest KIZH silhouettes.
             </p>
             <Link
               href="/shop"

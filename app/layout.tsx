@@ -36,17 +36,17 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: "KHIZ — Built Different. Worn Differently.",
-    template: "%s | KHIZ",
+    default: "KIZH — Built Different. Worn Differently.",
+    template: "%s | KIZH",
   },
   description:
-    "KHIZ is an independent luxury streetwear fashion label built around gothic aesthetics, oversized silhouettes, and rebellious expression.",
+    "KIZH is an independent luxury streetwear fashion label built around gothic aesthetics, oversized silhouettes, and rebellious expression.",
   openGraph: {
-    title: "KHIZ — Built Different. Worn Differently.",
+    title: "KIZH — Built Different. Worn Differently.",
     description:
       "Independent luxury streetwear. Gothic aesthetics, oversized silhouettes, and statement graphics.",
     type: "website",
-    siteName: "KHIZ",
+    siteName: "KIZH",
   },
 };
 
@@ -60,7 +60,7 @@ export default function RootLayout({
       lang="en"
       className={`${syne.variable} ${cormorant.variable} ${inter.variable}`}
     >
-      <body className="khiz-grain bg-obsidian text-bone antialiased selection:bg-bone selection:text-obsidian">
+      <body className="kizh-grain bg-obsidian text-bone antialiased selection:bg-bone selection:text-obsidian">
         <CartProvider>
           <SmoothScroll>
             <AnnouncementBar />

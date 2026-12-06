@@ -45,7 +45,7 @@ export function NewDropSection() {
           >
             <Image
               src="/images/collection-new-drop.png"
-              alt="KHIZ The New Drop Editorial"
+              alt="KIZH The New Drop Editorial"
               fill
               className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
               sizes="(max-width: 1024px) 100vw, 42vw"

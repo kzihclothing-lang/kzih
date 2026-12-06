@@ -6,7 +6,7 @@ import { ShopCatalogClient } from "@/components/products/ShopCatalogClient";
 export const metadata: Metadata = {
   title: "Shop All",
   description:
-    "Explore KHIZ luxury streetwear: oversized t-shirts, graphic tees, hoodies, cargo pants, denim, outerwear, and accessories.",
+    "Explore KIZH luxury streetwear: oversized t-shirts, graphic tees, hoodies, cargo pants, denim, outerwear, and accessories.",
 };
 
 async function ShopCatalogWrapper({
@@ -36,7 +36,7 @@ export default function ShopPage({
       <section className="border-b border-graphite/70 py-14 lg:py-20">
         <div className="max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-12">
           <p className="text-[10px] tracking-[0.32em] uppercase text-antique-silver mb-3">
-            KHIZ ARCHIVE &amp; SEASONAL
+            KIZH ARCHIVE &amp; SEASONAL
           </p>
           <h1 className="font-display font-extrabold text-4xl sm:text-6xl tracking-[0.06em] uppercase text-bone mb-4">
             SHOP ALL
@@ -68,7 +68,7 @@ export default function ShopPage({
             UNISEX FIT &amp; SIZE GUIDE
           </h2>
           <p className="text-xs text-antique-silver mb-8 max-w-xl leading-relaxed">
-            KHIZ garments are cut with an intentional oversized, boxy
+            KIZH garments are cut with an intentional oversized, boxy
             silhouette. Take your usual size for the intended drape, or size
             down for a closer fit.
           </p>

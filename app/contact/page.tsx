@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Contact & Client Services",
   description:
-    "Contact KHIZ client services, shipping and returns information, privacy policy, and terms.",
+    "Contact KIZH client services, shipping and returns information, privacy policy, and terms.",
 };
 
 export default function ContactPage() {
@@ -15,14 +15,14 @@ export default function ContactPage() {
             CLIENT SERVICES
           </p>
           <h1 className="font-display font-extrabold text-4xl sm:text-6xl tracking-[0.06em] uppercase text-bone mb-6">
-            CONTACT KHIZ
+            CONTACT KIZH
           </h1>
           <p className="text-sm text-antique-silver max-w-xl leading-relaxed">
             For order inquiries, press, or wholesale requests, reach out to our
             client services team.
           </p>
           <p className="text-xs tracking-[0.2em] uppercase text-bone mt-6">
-            CLIENT@KHIZ.STUDIO
+            CLIENT@KIZH.STUDIO
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export default function ContactPage() {
             PRIVACY POLICY
           </h2>
           <p className="text-sm text-antique-silver max-w-2xl leading-relaxed">
-            KHIZ respects your privacy. Personal information collected during
+            KIZH respects your privacy. Personal information collected during
             browsing or checkout is used solely to fulfill orders and provide
             requested dispatches.
           </p>
@@ -55,7 +55,7 @@ export default function ContactPage() {
           </h2>
           <p className="text-sm text-antique-silver max-w-2xl leading-relaxed">
             All content, imagery, and designs on this site are the property of
-            KHIZ. Sample catalog items are displayed for demonstration until
+            KIZH. Sample catalog items are displayed for demonstration until
             production inventory is connected.
           </p>
         </section>

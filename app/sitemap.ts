@@ -3,7 +3,7 @@ import { products } from "@/data/products";
 import { collections } from "@/data/collections";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://khiz.studio";
+  const baseUrl = "https://kizh.studio";
 
   const staticRoutes = [
     "",

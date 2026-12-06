@@ -30,7 +30,7 @@ export function Footer() {
                 href="/"
                 className="font-display font-extrabold text-2xl sm:text-3xl tracking-[0.34em] text-bone inline-block mb-5"
               >
-                KHIZ
+                KIZH
               </Link>
               <p className="text-xs tracking-[0.22em] uppercase text-antique-silver mb-6">
                 BUILT DIFFERENT. WORN DIFFERENTLY.
@@ -129,7 +129,7 @@ export function Footer() {
           {/* Newsletter Column */}
           <div className="lg:col-span-3">
             <h3 className="text-[10px] tracking-[0.28em] uppercase text-antique-silver mb-4">
-              ENTER THE KHIZ WORLD
+              ENTER THE KIZH WORLD
             </h3>
             <p className="text-xs text-antique-silver/85 leading-relaxed mb-5">
               Receive early access to seasonal drops, private releases, and
@@ -172,7 +172,7 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-16 pt-8 border-t border-graphite/60 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] tracking-[0.22em] uppercase text-antique-silver">
-          <p>&copy; 2026 KHIZ. ALL RIGHTS RESERVED.</p>
+          <p>&copy; 2026 KIZH. ALL RIGHTS RESERVED.</p>
           <p>A NEW LANGUAGE OF LUXURY STREETWEAR</p>
         </div>
       </div>

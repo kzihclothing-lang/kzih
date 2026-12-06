@@ -6,7 +6,7 @@ export interface NavItem {
 
 export const announcementConfig = {
   enabled: false,
-  text: "KHIZ — THE NEW SEASON IS HERE",
+  text: "KIZH — THE NEW SEASON IS HERE",
   href: "/collections/the-new-drop",
 };
 
@@ -61,7 +61,7 @@ export const footerLinks = {
     { label: "Outerwear", href: "/collections/outerwear" },
   ],
   house: [
-    { label: "About KHIZ", href: "/about" },
+    { label: "About KIZH", href: "/about" },
     { label: "Contact", href: "/contact" },
     { label: "Shipping & Returns", href: "/contact#shipping" },
     { label: "Size Guide", href: "/shop#size-guide" },

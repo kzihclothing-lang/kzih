@@ -82,11 +82,11 @@ export function Header() {
         {/* Center Wordmark */}
         <Link
           href="/"
-          aria-label="KHIZ Home"
+          aria-label="KIZH Home"
           className="absolute left-1/2 -translate-x-1/2 group"
         >
           <span className="font-display font-extrabold text-lg sm:text-2xl tracking-[0.24em] sm:tracking-[0.34em] text-bone group-hover:text-antique-silver transition-colors duration-300 select-none">
-            KHIZ
+            KIZH
           </span>
         </Link>
 
@@ -202,7 +202,7 @@ export function Header() {
                 href="/about"
                 className="text-xs tracking-[0.22em] uppercase text-muted-silver hover:text-bone"
               >
-                About KHIZ
+                About KIZH
               </Link>
               <Link
                 href="/account"

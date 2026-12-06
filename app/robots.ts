@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://khiz.studio/sitemap.xml",
+    sitemap: "https://kizh.studio/sitemap.xml",
   };
 }
 

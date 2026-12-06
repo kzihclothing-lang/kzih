@@ -8,7 +8,7 @@ export function CampaignEditorial() {
       <div className="absolute inset-0">
         <Image
           src="/images/campaign-bw.png"
-          alt="KHIZ Black and White Editorial Campaign"
+          alt="KIZH Black and White Editorial Campaign"
           fill
           className="object-cover object-center grayscale contrast-125"
           sizes="100vw"
@@ -25,14 +25,14 @@ export function CampaignEditorial() {
             NOT MADE TO BLEND IN.
           </h2>
           <p className="font-serif italic text-xl sm:text-2xl text-muted-silver leading-relaxed mb-10">
-            KHIZ exists beyond trends, beyond expectations and beyond
+            KIZH exists beyond trends, beyond expectations and beyond
             convention.
           </p>
           <Link
             href="/about"
             className="inline-flex items-center gap-4 px-8 py-4 border border-bone text-bone text-[11px] tracking-[0.26em] uppercase hover:bg-bone hover:text-obsidian transition-colors duration-300"
           >
-            <span>EXPLORE KHIZ</span>
+            <span>EXPLORE KIZH</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
