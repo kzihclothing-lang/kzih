@@ -1,26 +1,91 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --khiz-obsidian: #090909;
+  --khiz-charcoal: #171717;
+  --khiz-graphite: #252525;
+  --khiz-antique-silver: #a7a39d;
+  --khiz-muted-silver: #c4c1bb;
+  --khiz-bone: #e8e5df;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-obsidian: var(--khiz-obsidian);
+  --color-charcoal: var(--khiz-charcoal);
+  --color-graphite: var(--khiz-graphite);
+  --color-antique-silver: var(--khiz-antique-silver);
+  --color-muted-silver: var(--khiz-muted-silver);
+  --color-bone: var(--khiz-bone);
+  --font-display: var(--font-syne), sans-serif;
+  --font-serif: var(--font-cormorant), serif;
+  --font-sans: var(--font-inter), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background-color: var(--khiz-obsidian);
+  color: var(--khiz-bone);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--khiz-obsidian);
+  color: var(--khiz-bone);
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow-x: clip;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle film grain texture */
+.khiz-grain::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+}
+
+/* Custom minimal scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--khiz-obsidian);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--khiz-graphite);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--khiz-antique-silver);
+}
+
+/* Selection */
+::selection {
+  background-color: var(--khiz-bone);
+  color: var(--khiz-obsidian);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
